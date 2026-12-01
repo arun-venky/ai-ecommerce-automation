@@ -1,0 +1,31 @@
+ai-ecommerce-automation/
+│
+├── README.md
+│
+├── docs/
+│   ├── 01-project-overview.md
+│   ├── 02-business-requirements.md
+│   ├── 03-functional-requirements.md
+│   ├── 04-system-architecture.md
+│   ├── 05-ai-architecture.md
+│   ├── 06-workflow-architecture.md
+│   ├── 07-database-design.md
+│   ├── 08-api-design.md
+│   ├── 09-marketplace-integration.md
+│   ├── 10-security.md
+│   ├── 11-testing.md
+│   └── 12-deployment.md
+│
+├── workflows/
+│
+├── agents/
+│
+├── prompts/
+│
+├── backend/
+│
+├── frontend/
+│
+├── database/
+│
+└── tests/
